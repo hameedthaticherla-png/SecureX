@@ -1,0 +1,21 @@
+timestamp,agent.name,rule.description,rule.level,rule.id,ml_prediction,confidence,classifier_output
+2026-11-26T23:03:02.656,amith-ubuntu,Possible SSH brute-force attack: 5 failed login attempts from the same source IP within 60 seconds.,10,100002,suspicious,71.73%,"===== SECUREX BATCH ALERT ANALYSIS =====
+Enter alert descriptions one per line.
+Press Enter on an empty line to finish.
+
+Alert: Alert: 
+Classification: SUSPICIOUS
+Model confidence: 71.73%
+
+1 alerts analyzed.
+Results saved to analysis_results.csv"
+2026-11-26T23:02:38.691,amith-ubuntu,Possible SSH brute-force attack: 5 failed login attempts from the same source IP within 60 seconds.,10,100002,suspicious,71.73%,"===== SECUREX BATCH ALERT ANALYSIS =====
+Enter alert descriptions one per line.
+Press Enter on an empty line to finish.
+
+Alert: Alert: 
+Classification: SUSPICIOUS
+Model confidence: 71.73%
+
+1 alerts analyzed.
+Results saved to analysis_results.csv"
